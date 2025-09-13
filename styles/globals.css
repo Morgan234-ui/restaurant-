@@ -1,0 +1,725 @@
+@font-face {
+    font-family: logo;
+    src: url('../public/assets/fonts/Raleway-Medium.ttf');
+}
+
+@font-face {
+    font-family: hello;
+    src: url('../public/assets/fonts/Raleway-ExtraBold.ttf');
+}
+
+@font-face {
+    font-family: body-reg;
+    src: url('../public/assets/fonts/Raleway-Regular.ttf');
+}
+
+@font-face {
+    font-family: body-mid;
+    src: url('../public/assets/fonts/Raleway-Medium.ttf');
+}
+
+@font-face {
+    font-family: body-semi;
+    src: url('../public/assets/fonts/Raleway-SemiBold.ttf');
+}
+
+@font-face {
+    font-family: body-bold;
+    src: url('../public/assets/fonts/Raleway-Bold.ttf');
+}
+
+
+:root {
+    --fill: -webkit-fill-available;
+    --primary-lock: #00200b;
+    --white-lock: #ffffff;
+    --txt-black-lock: #0e0e0e;
+    --input-color-lock: #606060;
+    --input-color: #606060;
+    --input-bg-lock: #e1e1e175;
+    --box-shadow-lock: #91919196;
+    --nav-bg-lock: #d1d1d175;
+    --txt-black: #0e0e0e;
+    --grey: #f5f5f5;
+    --white: #ffffff;
+    --nav-bg: #ffffff;
+}
+
+body {
+    padding: 0;
+    margin: 0;
+}
+/* ------------------ H E A D E R   S T Y L I N G --------------- */
+
+/* .container {
+    min-height: 100vh;
+    background-color: #f8f7f4;
+    font-family:'inter',  -apple-system, BlinkMacSystemFont,  sans-serif ;
+} */
+.header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(248, 247, 244, 0.95);
+    backdrop-filter: blur(10px);
+    z-index: 100;
+    padding: 1rem 0;
+}
+
+.nav {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2rem;
+}
+
+.logo {
+    font-weight: 600;
+    font-size: 1.25rem;
+    color: blue;
+}
+
+.navlinks {
+    display: flex;
+    gap: 2rem;
+    cursor: pointer;
+}
+
+.navlinks a {
+    text-decoration: none;
+    color: rgb(92, 92, 255);
+    font-weight: 400;
+    transition: color 0.3s ease;
+    padding: 2px 5px;
+}
+
+.navlinks a:hover {
+    color: black;
+    background-color: var(--nav-bg-lock);
+    border-radius: 1rem;
+}
+
+.menu-icon {
+    display: none;
+}
+
+.bookBtn {
+    background: blue;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 2rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.bookBtn:hover {
+    background: green;
+    transform: translateY(-2px);
+}
+
+.main {
+    padding-top:80px ;
+}
+
+
+/* -------------------------------- H E R O   S T Y L I N G ---------------------- */
+
+.hero {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.heroContent {
+    color: rgb(64, 64, 124);
+}
+.image-hero {
+    position: relative;
+}
+
+.image-hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.subtitle {
+    color: rgb(118, 118, 187);
+    margin-bottom: 1rem;
+    font-size: 0.95rem;
+}
+
+.heroTitle {
+    font-size: 3.5rem;
+    font-weight: 300;
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+}
+
+.rating {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+    padding: 0.5rem 1rem;
+    background: var(--nav-bg-lock);
+    border-radius: 2rem;
+    width: fit-content;
+    box-shadow: 0 4px 6px  rgb(17, 17, 17);
+}
+
+.stars {
+    color: #f6ad55;
+}
+
+.heroDescription {
+    color: black;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+    max-width: 400px;
+}
+
+.ctaBtn {
+    background: #2d3748;
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 2rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.ctaBtn:hover {
+    background: green;
+    transform: translateY(-2px);
+}
+
+.heroImage {
+    position: relative;
+    height: 500px;
+}
+
+.modernHouse {
+    width: 100%;
+    height: 100%;
+    background:linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 1rem;
+    position: relative;
+    overflow: hidden;
+    gap: 0.5rem;
+    background-image: 
+        linear-gradient(45deg, rgba(255,255,255,0.1) 25%, transparent 25%),
+        linear-gradient(-45deg, rgba(255,255,255,0.1) 25%, transparent 25% ),
+        linear-gradient(45deg, transparent 75%, rgba(255,255,255,0.1) 75%),
+        linear-gradient(-45deg, transparent 75%, rgba(255,255,255,0.1) 75%);
+    background-size: 30px 30px;
+    background-position: 0 0, 0 15px, 15px, -15px, -15px 0px;
+    margin-top: 2rem;
+
+}
+
+.modernHouse img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.poolArea {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 100px;
+    background: rgba(106, 183, 227, 0.3);
+    border-radius: 0 0 1rem 1rem;
+}
+
+.poolArea img {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+}
+
+/* ---------------------- F E A T U R E S   S T Y L I N G -------------------------- */
+
+.featureSection {
+    background: white;
+    padding: 4rem 0;
+}
+
+.featureGrid {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.featureCard {
+    background:#e6e6e6;
+    padding: 3rem;
+    border-radius: 1rem;
+}
+
+.featureCard h3 {
+    font-size: 2rem;
+    color: #2d3748;
+    margin-bottom: 1rem;
+    font-weight: 400;
+}
+
+.featureImages {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr ;
+    gap: 1rem;
+    margin: 2rem 0;
+    height: 300px;
+}
+
+.featureImages img {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    border-radius: 1rem;
+}
+
+.featureImg1 {
+    background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+    border-radius: 0.5rem;
+}
+
+.featureImg2 {
+    background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+    border-radius: 0.5rem;
+}
+
+.featureImg3 {
+    background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+    border-radius: 0.5rem;
+}
+
+.featureImg4 {
+   background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+    border-radius: 0.5rem;
+}
+
+.featureLabels {
+    display: flex;
+    gap: 2rem;
+    color:black;
+    font-weight: 500;
+    font-size: 30px;
+}
+
+/* ========================== A M E N I T I E S   S T Y L I N G =================== */
+
+.amenitiesSection {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.amenitiesSection h2 {
+    font-size: 2.5rem;
+    color: #2d3748;
+    margin-bottom: 1rem;
+    font-weight: 4000;
+}
+
+.amenitiesSection p {
+    color: #506d99;
+    margin-bottom: 3rem;
+    max-width: 600px;
+    margin-left:auto;
+    margin-right: auto;
+}
+
+.amenitiesGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.amenityItem {
+    text-align: center;
+    padding: 1.5rem;
+    background: rgba(218, 218, 218);
+    border-radius: 1rem;
+    transition: transform 0.3s ease;
+}
+
+.amenityItem:hover {
+    transform: translateY(-20PX);
+}
+
+.amenityIcon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.amenityIcon img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 1rem;
+}
+
+.amenityItem h4 {
+    color: #2d3748;
+    margin-bottom: 0.5rem;
+}
+
+.amenityItem p {
+    color: #718096;
+    font-size: 0.9rem;
+}
+
+/* ================= C I T Y    S T Y L I N G ======================= */
+
+.citySection {
+    background: #2d3748;
+    color: white;
+    padding: 4rem 0;
+    margin-top: 50px;
+}
+
+.cityContent {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.citySubtitle {
+    color: rgba(255, 255, 255, 0.8) ;
+    margin-bottom: 1rem;
+}
+
+.citySection h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+    font-weight: 1000;
+}
+
+.citySection P:last-child {
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.6;
+}
+
+.cityImage {
+    height: 400px;
+}
+
+.apartmentInterior {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #ffeaa7 0%, #fab1a0);
+    border-radius: 1rem;
+    background-image: 
+    radial-gradient(circle at 25% 25%, rgba(255,255,255, 0.2) 2px, transparent 2px),
+    radial-gradient(circle at 75% 75%, rgba(255,255,255,0.15) 2px, transparent 2px);
+    background-size: 50px 50px;
+    margin-top: 30px;
+
+}
+
+.apartmentInterior img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 1rem;
+}
+
+/* ========================== B O O K I N G S E C T I O N   S T Y L I N G ============================== */
+
+.bookingSection {
+    padding: 4rem 0;
+    background: #5d6d7e;
+    margin-top: 50px;
+}
+
+.bookingContent {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.bookingForm {
+    color: white;
+}
+
+.bookingForm h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    font-weight: 500;
+}
+
+.bookingForm p {
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: 2rem;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.formRow {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+
+
+.inputGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.inputGroup label {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 0.9rem;
+}
+
+.dateInput,
+.selectInput {
+    padding: 0.7rem;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    border-radius: 0.5rem;
+    backdrop-filter: blur(10px);
+}
+
+.dateInput::placeholder,
+.selectInput option {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.submitBtn {
+    background: white;
+    color: #2d3748;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 2rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.submitBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.bookingImage {
+    height: 400px;
+}
+
+.sunliteRoom {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #74b9ff 0%, #0984e3 100%);
+    border-radius: 1rem;
+    background-image: 
+    linear-gradient(45deg, rgba(255,255,255,0.15) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(255,255,255,0.15) 25%, transparent 25%);
+    background-size: 40px 40px;
+    margin-top: 30px;
+
+}
+
+.sunliteRoom img {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    border-radius: 1rem;
+}
+
+.finalSection {
+    max-width: 1200px;
+    margin: 4rem auto 0;
+    padding: 0 2rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.finalImage {
+    height: 400px;
+    background: linear-gradient(135deg, #fd79a8 0%, #fdcb6e 100%);
+    border-radius: 1rem;
+    background-image: 
+    repeating-linear-gradient(45deg, rgba(255,255,255,0.1) 0, rgba(255,255,255,0.1) 2px, transparent 2px);
+}
+
+.finalImage img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 1rem;
+}
+
+.finalText {
+    color: white;
+}
+
+.finalText p:first-child {
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: 1rem;
+}
+
+.finalText h2 {
+    font-size: 2.2rem;
+    margin-bottom: 1.5rem;
+    font-weight: 400;
+}
+
+.finalText p:last-child {
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.6;
+}
+
+/* ============================================ A B O U T  U S ======================================= */
+
+.user-info {
+    position: fixed;
+    left: 0;
+    top: 0;
+    right: 0;
+    height: 100vh;
+}
+
+.info-content {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.info-image {
+    width: 100%;
+    height: 100%;
+}
+
+.info-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.info-text {
+    position: absolute;
+    width: 1300px;
+    height: fit-content;
+    display: flex;
+}
+
+.info-text-column {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    color: white;
+    top: -800px;
+    left: 76px;
+}
+
+.info-text-column h2 {
+    font-size: 4rem;
+}
+
+.info-text-column p {
+    font-size: 2rem;
+}
+
+/* .info-sub-image {
+     width: 100%;
+    height: 100%; 
+} */
+
+.info-sub-image img {
+    width: 60%;
+    height: 100%;
+    top: -700px;
+    left: 833px;
+    position: relative;
+    object-fit: cover;
+    border-top-left-radius: 20%;
+    border-bottom-right-radius: 20%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 2rem 1rem;
+    }
+
+    .heroTitle {
+        font-size: 2.5rem;
+    }
+
+    .menu-icon {
+        display: flex;
+    }
+
+    .nav-menu {
+        display: none;
+    }
+
+    .featureGrid,
+    .cityContent,
+    .AboutUs,
+    .bookingContent,
+    .finalSection {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .amenitiesGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .formRow {
+        grid-template-columns: 1fr;
+    }
+
+    .navlinks {
+        display: flex;
+        flex-direction: column;
+        gap: .5rem;
+    }
+}

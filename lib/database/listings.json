@@ -1,0 +1,32 @@
+{
+  "properties": [
+    {
+      "FullName": "morgan",
+      "Address": "No. 19 okocha/owhipa street",
+      "PhoneNo": 0,
+      "Email": "edachemorgan10@gmail.com",
+      "ItemOrdered": "jollof"
+    },
+    {
+      "FullName": "anthony wigins",
+      "Address": "bleach avenue, peckam london",
+      "PhoneNo": "08126201628",
+      "Email": "anthonywigins@gmail.com",
+      "ItemOrdered": "milk, butter pie"
+    },
+    {
+      "FullName": "joshua",
+      "Address": "olamide",
+      "PhoneNo": "08126201628",
+      "Email": "olamidejoshua@gmail.com",
+      "ItemOrdered": "kentucky fried chicken, a bottle of milk"
+    },
+    {
+      "FullName": "joshua",
+      "Address": "olamide",
+      "PhoneNo": "08126201628",
+      "Email": "olamidejoshua@gmail.com",
+      "ItemOrdered": "kentucky fried chicken, a bottle of milk"
+    }
+  ]
+}
